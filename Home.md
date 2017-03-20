@@ -1,4 +1,3 @@
-Welcome to the dumplings wiki!
 
  * [正确关闭服务](https://github.com/TheraPackages/dumplings/wiki/%E6%AD%A3%E7%A1%AE%E5%85%B3%E9%97%AD%E6%9C%8D%E5%8A%A1)
 
