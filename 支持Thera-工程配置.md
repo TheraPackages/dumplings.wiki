@@ -2,6 +2,8 @@
 
 发送POST localhost:7001/theraConfig 请求，可以设置和thera IDE相关的工程配置。
 
+`curl -vX POST http://localhost:7001/theraConfig -d @theraConfig.json -H "Content-Type: application/json"`
+
 ```
 {
   "message" : "theraConfig",
@@ -27,4 +29,3 @@ data.transformPath | 可选 | transform 产出文件保存路径。若不设置�
 data.mock | 可选 | mock配置
 
 
-`curl -vX POST http://localhost:7001/theraConfig -d @theraConfig.json -H "Content-Type: application/json"`
