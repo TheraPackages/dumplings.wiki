@@ -25,3 +25,6 @@ message | 必填 | 值为'theraConfig'
 data.main | 必填 | thera主入口文件 (.we/.vue)
 data.transformPath | 可选 | transform 产出文件保存路径。若不设置，则默认保存在主入口文件同级目录下
 data.mock | 可选 | mock配置
+
+
+`curl -vX POST http://localhost:7001/theraConfig -d @theraConfig.json -H "Content-Type: application/json"`
